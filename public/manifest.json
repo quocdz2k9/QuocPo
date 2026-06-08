@@ -1,0 +1,17 @@
+{
+  "name": "Hơi Thở Hải Tặc",
+  "short_name": "HTHT",
+  "description": "Game OnePiece Hít Một Hơi Là Ra Khơi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
+

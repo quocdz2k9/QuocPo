@@ -1,0 +1,27 @@
+generator client {
+  provider        = "prisma-client-js"
+  output          = "../generated/prisma"
+  previewFeatures = ["driverAdapters"]
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model GiftCode {
+  id   Int    @id @default(autoincrement())
+  code String @unique
+}
+
+model Event {
+  id   Int    @id @default(autoincrement())
+  name String
+  url  String
+}
+
+model UsageLog {
+  id        Int      @id @default(autoincrement())
+  invite    String
+  quantity  Int
+  createdAt DateTime @default(now())
+}
